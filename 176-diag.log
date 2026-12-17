@@ -1,0 +1,37 @@
+total 436
+drwxr-xr-x 1 alice alice  1560 Dec 17 15:53 .
+drwxr-xr-x 1 alice alice    64 Dec 17 15:16 ..
+-rw-r--r-- 1 alice alice  4540 Dec 17 15:05 rustdesk_r2026-12-17_15-05-06.log
+-rw-r--r-- 1 alice alice  5118 Dec 17 15:16 rustdesk_r2026-12-17_15-16-28.log
+-rw-r--r-- 1 alice alice 20261 Dec 17 15:18 rustdesk_r2026-12-17_15-16-39.log
+-rw-r--r-- 1 alice alice  5398 Dec 17 15:18 rustdesk_r2026-12-17_15-18-02.log
+-rw-r--r-- 1 alice alice 20134 Dec 17 15:19 rustdesk_r2026-12-17_15-18-40.log
+-rw-r--r-- 1 alice alice  6012 Dec 17 15:20 rustdesk_r2026-12-17_15-19-58.log
+-rw-r--r-- 1 alice alice 18422 Dec 17 15:21 rustdesk_r2026-12-17_15-20-51.log
+-rw-r--r-- 1 alice alice  2224 Dec 17 15:21 rustdesk_r2026-12-17_15-21-09.log
+-rw-r--r-- 1 alice alice 21385 Dec 17 15:27 rustdesk_r2026-12-17_15-21-12.log
+-rw-r--r-- 1 alice alice 20134 Dec 17 15:29 rustdesk_r2026-12-17_15-27-44.log
+-rw-r--r-- 1 alice alice  3979 Dec 17 15:29 rustdesk_r2026-12-17_15-29-05.log
+-rw-r--r-- 1 alice alice 20136 Dec 17 15:30 rustdesk_r2026-12-17_15-29-09.log
+-rw-r--r-- 1 alice alice  6274 Dec 17 15:31 rustdesk_r2026-12-17_15-30-26.log
+-rw-r--r-- 1 alice alice 38060 Dec 17 15:32 rustdesk_r2026-12-17_15-31-26.log
+-rw-r--r-- 1 alice alice  2314 Dec 17 15:32 rustdesk_r2026-12-17_15-32-21.log
+-rw-r--r-- 1 alice alice 47890 Dec 17 15:48 rustdesk_r2026-12-17_15-32-25.log
+-rw-r--r-- 1 alice alice  4526 Dec 17 15:48 rustdesk_r2026-12-17_15-48-41.log
+-rw-r--r-- 1 alice alice 20267 Dec 17 15:50 rustdesk_r2026-12-17_15-48-53.log
+-rw-r--r-- 1 alice alice  4110 Dec 17 15:50 rustdesk_r2026-12-17_15-50-16.log
+-rw-r--r-- 1 alice alice 20133 Dec 17 15:51 rustdesk_r2026-12-17_15-50-20.log
+-rw-r--r-- 1 alice alice  6184 Dec 17 15:52 rustdesk_r2026-12-17_15-51-39.log
+-rw-r--r-- 1 alice alice 38054 Dec 17 15:53 rustdesk_r2026-12-17_15-52-39.log
+-rw-r--r-- 1 alice alice  2314 Dec 17 15:53 rustdesk_r2026-12-17_15-53-34.log
+-rw-r--r-- 1 alice alice 62014 Dec 17 16:14 rustdesk_rCURRENT.log
+[2026-12-17 15:49:15.802119 +00:00] INFO [src/server/wayland.rs:467] update mouse resolution: (0, 2944), (0, 1080)
+[2026-12-17 15:49:22.055408 +00:00] WARN [src/server/connection.rs:3031] ipc to connection manager exit: reset by the peer
+[2026-12-17 15:50:16.373638 +00:00] WARN [src/server/connection.rs:3031] ipc to connection manager exit: reset by the peer
+[2026-12-17 15:50:16.834899 +00:00] INFO [src/server.rs:672] DISPLAY=Ok(":1")
+[2026-12-17 15:50:20.689002 +00:00] INFO [src/server.rs:672] DISPLAY=Ok(":1")
+[2026-12-17 15:50:38.637772 +00:00] INFO [src/server/wayland.rs:467] update mouse resolution: (0, 2944), (0, 1080)
+[2026-12-17 15:50:44.887673 +00:00] WARN [src/server/connection.rs:3031] ipc to connection manager exit: reset by the peer
+[2026-12-17 15:51:39.126156 +00:00] WARN [src/server/connection.rs:3031] ipc to connection manager exit: reset by the peer
+[2026-12-17 15:51:39.560863 +00:00] INFO [src/server.rs:672] DISPLAY=Ok(":1")
+exit=0 16:14:27
