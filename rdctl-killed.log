@@ -1,8 +1,9 @@
-[1797520648.96] LOGIN ok Linux privacy_feature False impls [] displays ['1024x768']
-[1797520651.96] DONE 1 login
-[1797520652.36] PRIVACY PrvNotSupported 'Unsupported. 1 Multi-screen is not supported. 2 Please confirm the license is activated.' privacy_mode_impl_linux
-[1797520652.36] PRIVACY reply in 0.00s
-[1797520652.36] DONE 2 on
-[1797520657.91] EOF peer closed the connection
-[1797520657.92] DONE 3 pump 2
-[1797520666.92] DONE 4 close
+[1797521308.87] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797521311.87] DONE 1 login
+[1797521312.33] PRIVACY PrvOnFailed 'output 58 cannot be blacked out; another program may control it' privacy_mode_impl_linux
+[1797521312.33] PRIVACY reply in 0.04s
+[1797521312.33] DONE 2 on
+[1797521317.88] EOF peer closed the connection
+[1797521317.88] NOCONN pump 2
+[1797521317.88] DONE 3 pump 2
+[1797521327.37] DONE 4 close

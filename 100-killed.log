@@ -1,0 +1,23 @@
+[1797521308.87] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797521311.87] DONE 1 login
+[1797521312.33] PRIVACY PrvOnFailed 'output 58 cannot be blacked out; another program may control it' privacy_mode_impl_linux
+[1797521312.33] PRIVACY reply in 0.04s
+[1797521312.33] DONE 2 on
+SCREEN killed-on SHOWN CRC samples=120 unique=11 top=     24 0xa127a178      18 0x80028360      18 0x3e18ea6e 
+INPUT killed-on: 2 physical events reached a reader
+15:28:37.878430610
+[1797521317.88] EOF peer closed the connection
+[1797521317.88] NOCONN pump 2
+[1797521317.88] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN CRC samples=120 unique=9 top=     25 0xa746a8c0      25 0x28a20e67      19 0x5447c257 
+[1797521327.37] DONE 4 close
+149770 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+149772 /usr/share/rustdesk/rustdesk --server
+[2026-12-17 15:28:02.759481 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:02.799652 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:28:32.331494 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:32.372626 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:16:57.661890 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+[2026-12-17 15:17:54.799318 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+exit=0 15:28:50
