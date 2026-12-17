@@ -1,0 +1,38 @@
+[2026-12-17 15:49:15.726599 +00:00] INFO [src/rendezvous_mediator.rs:1453] direct access from [::ffff:10.0.2.2]:58866
+[2026-12-17 15:49:15.740090 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:49:15.740361 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:382] perform;
+[2026-12-17 15:49:15.740398 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:935] write_command; command=Auth(Some(External), Some([49, 48, 48, 48]))
+[2026-12-17 15:49:15.740422 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:953] read_command;
+[2026-12-17 15:49:15.740444 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:935] write_command; command=NegotiateUnixFD
+[2026-12-17 15:49:15.740460 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:953] read_command;
+[2026-12-17 15:49:15.740509 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:935] write_command; command=Begin
+[2026-12-17 15:49:15.740620 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/socket_reader.rs:33] socket reader;
+[2026-12-17 15:49:15.741753 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:382] perform;
+[2026-12-17 15:49:15.741781 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:935] write_command; command=Auth(Some(External), Some([49, 48, 48, 48]))
+[2026-12-17 15:49:15.741800 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:953] read_command;
+[2026-12-17 15:49:15.741835 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:935] write_command; command=NegotiateUnixFD
+[2026-12-17 15:49:15.741849 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:953] read_command;
+[2026-12-17 15:49:15.741904 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/handshake.rs:935] write_command; command=Begin
+[2026-12-17 15:49:15.741979 +00:00] INFO [/root/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zbus-3.15.2/src/socket_reader.rs:33] socket reader;
+[2026-12-17 15:49:15.765601 +00:00] INFO [src/server/connection.rs:2278] peer info supported_encoding: SupportedEncoding { h264: false, h265: false, vp8: true, av1: true, i444: MessageField(Some(CodecAbility { vp8: false, vp9: true, av1: true, h264: false, h26
+[2026-12-17 15:49:15.802119 +00:00] INFO [src/server/wayland.rs:467] update mouse resolution: (0, 2944), (0, 1080)
+[2026-12-17 15:49:22.055408 +00:00] WARN [src/server/connection.rs:3031] ipc to connection manager exit: reset by the peer
+[2026-12-17 15:50:10.100754 +00:00] INFO [src/rendezvous_mediator.rs:1453] direct access from [::ffff:10.0.2.2]:42666
+[2026-12-17 15:50:10.134468 +00:00] INFO [src/server/connection.rs:2278] peer info supported_encoding: SupportedEncoding { h264: false, h265: false, vp8: true, av1: true, i444: MessageField(Some(CodecAbility { vp8: false, vp9: true, av1: true, h264: false, h26
+[2026-12-17 15:50:16.373638 +00:00] WARN [src/server/connection.rs:3031] ipc to connection manager exit: reset by the peer
+### service
+[2026-12-17 15:49:15.807561 +00:00] INFO [src/server/uinput.rs:1087] Refresh uinput mouce with rng_x: (0, 2944), rng_y: (0, 1080)
+[2026-12-17 15:50:16.450630 +00:00] INFO [src/platform/linux.rs:1352] restart server
+[2026-12-17 15:50:16.491222 +00:00] INFO [src/server/uinput.rs:1076] UInput mouse ipc connection closed: reset by the peer
+[2026-12-17 15:50:16.491649 +00:00] INFO [src/server/uinput.rs:1028] UInput keyboard ipc connection closed: reset by the peer
+[2026-12-17 15:50:16.858636 +00:00] INFO [src/server/uinput.rs:1057] Create uinput mouce with rng_x: (0, 1920), rng_y: (0, 1080)
+### cm
+check-hwcodec-config
+cm
+server
+tray
+[2026-12-17 15:49:16.010331 +00:00] INFO [src/ipc.rs:786] Started ipc_cm server at path: /tmp/RustDesk-1000/ipc_cm
+[2026-12-17 15:49:16.010853 +00:00] INFO [src/ipc.rs:786] Started ipc_pa server at path: /tmp/RustDesk-1000/ipc_pa
+[2026-12-17 15:50:10.355583 +00:00] INFO [src/ipc.rs:786] Started ipc_pa server at path: /tmp/RustDesk-1000/ipc_pa
+[2026-12-17 15:50:10.355992 +00:00] INFO [src/ipc.rs:786] Started ipc_cm server at path: /tmp/RustDesk-1000/ipc_cm
+exit=0 16:15:20
