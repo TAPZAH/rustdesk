@@ -1,0 +1,9 @@
+pacman=0
+(3/4) Arming ConditionNeedsUpdate...
+(4/4) Updating icon theme caches...
+active
+Running as unit: rdbuild.service; invocation ID: 3979b5eb0f7c44b5bbf4f42760ad5877
+warning: `enigo` (manifest) generated 1 warning
+    Updating git repository `https://github.com/rustdesk-org/tungstenite-rs`
+    Updating git repository `https://github.com/rustdesk-org/webrtc`
+exit=0 15:05:09
