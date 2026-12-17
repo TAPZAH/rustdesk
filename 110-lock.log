@@ -1,0 +1,61 @@
+session 1
+focus heading Share “Virtual-2” False
+press Share True
+[1797521366.89] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797521396.88] EOF timed out
+[1797521396.88] DONE 1 login lock
+[1797521396.91] NOCONN on
+[1797521396.91] DONE 2 on
+SCREEN lock-on SHOWN mean=0.612559
+[1797521400.77] DONE 3 close
+1797521399.779629553 mean=0.612559 locked=no  <- first SHOWN
+1797521400.227124317 mean=0.612552 locked=no
+1797521400.502106709 mean=0.612552 locked=no
+1797521400.773215446 mean=0.612559 locked=no
+1797521401.077892336 mean=0.612559 locked=no
+1797521401.374115342 mean=0.612552 locked=no
+1797521401.649219733 mean=0.612552 locked=no
+1797521401.929556998 mean=0.612559 locked=no
+1797521402.174509427 mean=0.612559 locked=no
+1797521402.457615814 mean=0.612552 locked=no
+1797521402.729216747 mean=0.612559 locked=no
+1797521402.987887444 mean=0.612559 locked=no
+1797521403.237562743 mean=0.612552 locked=no
+1797521403.496498821 mean=0.612552 locked=no
+1797521403.778379376 mean=0.612559 locked=no
+1797521404.081462059 mean=0.612559 locked=no
+1797521404.337925061 mean=0.612552 locked=no
+1797521404.609875568 mean=0.612552 locked=no
+1797521404.880215675 mean=0.612559 locked=no
+1797521405.152470209 mean=0.612559 locked=no
+1797521405.409833279 mean=0.612552 locked=no
+1797521405.692469379 mean=0.612552 locked=no
+1797521405.963438091 mean=0.612559 locked=no
+1797521406.239186296 mean=0.612552 locked=no
+1797521406.523797828 mean=0.612552 locked=no
+1797521406.804451990 mean=0.612559 locked=no
+1797521407.100147956 mean=0.612559 locked=no
+1797521407.377257755 mean=0.612552 locked=no
+1797521407.654656205 mean=0.612552 locked=no
+1797521407.935139920 mean=0.612559 locked=no
+1797521408.232495287 mean=0.612552 locked=no
+1797521408.506481478 mean=0.612552 locked=no
+1797521408.769947178 mean=0.612559 locked=no
+1797521409.039612990 mean=0.612559 locked=no
+1797521409.304687966 mean=0.612552 locked=no
+1797521409.544691259 mean=0.612552 locked=no
+1797521409.816042147 mean=0.612559 locked=no
+1797521410.091743536 mean=0.612559 locked=no
+1797521410.349270327 mean=0.612552 locked=no
+1797521410.612768134 mean=0.612552 locked=no
+SCREEN lock-after SHOWN mean=0.612559
+LockedHint=no
+[2026-12-17 15:16:58.913465 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:18:54.527955 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:21:05.207025 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 15:21:05.207502 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:21:05.285027 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:21:08.689289 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 15:28:05.283908 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:29:26.859706 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+exit=0 15:30:15
