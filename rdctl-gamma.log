@@ -1,7 +1,9 @@
-[1797521323.46] LOGIN error connection refused
-[1797521323.46] DONE 1 login
-[1797521323.83] NOCONN on
-[1797521323.83] DONE 2 on
-[1797521331.92] NOCONN off
-[1797521331.92] DONE 3 off
-[1797521335.10] DONE 4 close
+[1797522608.24] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797522611.28] DONE 1 login
+[1797522611.72] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797522611.72] PRIVACY reply in 0.03s
+[1797522611.72] DONE 2 on
+[1797522620.41] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797522620.41] PRIVACY reply in 0.36s
+[1797522620.41] DONE 3 off
+[1797522623.74] DONE 4 close
