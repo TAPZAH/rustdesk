@@ -1,0 +1,27 @@
+[1797520675.54] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797520682.09] EOF peer closed the connection
+[1797520682.09] DONE 1 login
+cards []
+cards []
+cards []
+cards []
+cards []
+cards []
+cards []
+cards []
+cards []
+cards []
+no picker answered
+[1797520715.88] NOCONN on
+[1797520715.88] DONE 2 on
+SCREEN killed-on SHOWN mean=0.347857
+INPUT killed-on: 2 physical events reached a reader
+15:18:39.629728386
+[1797520719.64] NOCONN pump 2
+[1797520719.64] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN mean=0.347868
+[1797520727.24] DONE 4 close
+136887 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+136889 /usr/share/rustdesk/rustdesk --server
+exit=0 15:18:50
