@@ -1,0 +1,37 @@
+### base
+SCREEN base SHOWN CRC samples=120 unique=5 top=     60 0x96fced82      36 0xe97802d4      18 0x087813b2 
+INPUT base: 2 physical events reached a reader
+[1797520663.57] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797520666.61] DONE 1 login
+[1797520667.77] FRAME base 1024x768 mean=0.6776 age=0.1s frames 44
+[1797520667.77] DONE 2 shot base
+### on
+[1797520668.21] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797520668.21] PRIVACY reply in 0.04s
+[1797520668.21] DONE 3 on
+SCREEN on SHOWN CRC samples=109 unique=2 top=    109 0x4c4126bf       1  
+[1797520672.45] FRAME on 1024x768 mean=0.6773 age=0.0s frames 82
+[1797520672.45] DONE 4 shot on
+INPUT on: 0 physical events reached a reader
+INPUT on: 0 events of a foreign uinput keyboard reached a reader
+### off
+[1797520680.22] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797520680.22] PRIVACY reply in 0.00s
+[1797520680.22] DONE 5 off
+SCREEN off SHOWN CRC samples=120 unique=4 top=     60 0xf4bba2bd      33 0xf0284e66      27 0x478c5bc8 
+[1797520684.45] FRAME off 1024x768 mean=0.6773 age=0.0s frames 181
+[1797520684.45] DONE 6 shot off
+INPUT off: 2 physical events reached a reader
+[1797520686.91] DONE 7 close
+[2026-12-17 15:04:57.996243 +00:00] INFO [src/server/uinput.rs:1237] start uinput control service
+[2026-12-17 15:17:10.047380 +00:00] INFO [src/server/uinput.rs:1242] start uinput control service
+[2026-12-17 15:17:22.167184 +00:00] INFO [src/server/uinput.rs:1242] start uinput control service
+[2026-12-17 15:17:48.222028 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:18:00.259621 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:17:43.501561 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:17:43.502545 +00:00] INFO [src/platform/linux.rs:3387] wakelock: keepawake could not take the inhibit (org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable)
+[2026-12-17 15:17:43.503585 +00:00] INFO [src/platform/linux.rs:3400] wakelock: the logind idle/sleep inhibit did not come back either (org.freedesktop.DBus.Error.AccessDenied: Permission denied)
+[2026-12-17 15:17:43.503959 +00:00] INFO [src/platform/linux.rs:3347] wakelock: no session idle inhibitor answered, so the compositor may still blank this screen (org.gnome.SessionManager: The name is not activatable; org.freedesktop.PowerManagement: The name is not activatable)
+[2026-12-17 15:17:43.586878 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:18:06.921365 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+exit=0 15:18:09
