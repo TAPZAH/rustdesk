@@ -1,0 +1,51 @@
+### base
+SCREEN base SHOWN CRC samples=119 unique=7 top=     37 0xdf598c19      25 0x912089c9      18 0xcabe4805 
+INPUT base: 2 physical events reached a reader
+[1797521278.30] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797521281.30] DONE 1 login
+[1797521282.31] FRAME base 1024x768 mean=0.5039 age=0.0s frames 33
+[1797521282.31] DONE 2 shot base
+### on
+[1797521282.75] PRIVACY PrvOnFailed 'output 58 cannot be blacked out; another program may control it' privacy_mode_impl_linux
+[1797521282.75] PRIVACY reply in 0.04s
+[1797521282.75] DONE 3 on
+SCREEN on SHOWN CRC samples=119 unique=10 top=     21 0xd644e7f8      18 0xe923650a      18 0x61fb3be2 
+[1797521286.99] FRAME on 1024x768 mean=0.5039 age=0.0s frames 78
+[1797521286.99] DONE 4 shot on
+INPUT on: 2 physical events reached a reader
+INPUT on: 4 events of a foreign uinput keyboard reached a reader
+### off
+[1797521294.44] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797521294.44] PRIVACY reply in 0.00s
+[1797521294.44] DONE 5 off
+SCREEN off SHOWN CRC samples=119 unique=8 top=     42 0x0b4bbcb8      22 0xd8049def      18 0x58c87fe4 
+[1797521298.76] FRAME off 1024x768 mean=0.5039 age=0.0s frames 183
+[1797521298.76] DONE 6 shot off
+INPUT off: 2 physical events reached a reader
+[1797521300.84] DONE 7 close
+[2026-12-17 15:16:57.662240 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:16:57.663140 +00:00] INFO [src/platform/linux.rs:3387] wakelock: keepawake could not take the inhibit (org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable)
+[2026-12-17 15:16:57.664042 +00:00] INFO [src/platform/linux.rs:3400] wakelock: the logind idle/sleep inhibit did not come back either (org.freedesktop.DBus.Error.AccessDenied: Permission denied)
+[2026-12-17 15:16:57.664469 +00:00] INFO [src/platform/linux.rs:3347] wakelock: no session idle inhibitor answered, so the compositor may still blank this screen (org.gnome.SessionManager: The name is not activatable; org.freedesktop.PowerManagement: The name is not activatable)
+[2026-12-17 15:16:57.786033 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:17:20.105273 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 15:17:28.838374 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:17:28.839330 +00:00] INFO [src/platform/linux.rs:3387] wakelock: keepawake could not take the inhibit (org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable)
+[2026-12-17 15:17:28.840221 +00:00] INFO [src/platform/linux.rs:3400] wakelock: the logind idle/sleep inhibit did not come back either (org.freedesktop.DBus.Error.AccessDenied: Permission denied)
+[2026-12-17 15:17:28.840682 +00:00] INFO [src/platform/linux.rs:3347] wakelock: no session idle inhibitor answered, so the compositor may still blank this screen (org.gnome.SessionManager: The name is not activatable; org.freedesktop.PowerManagement: The name is not activatable)
+[2026-12-17 15:17:28.963181 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:17:54.799318 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+[2026-12-17 15:17:54.799867 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:17:54.800772 +00:00] INFO [src/platform/linux.rs:3387] wakelock: keepawake could not take the inhibit (org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable)
+[2026-12-17 15:17:54.801642 +00:00] INFO [src/platform/linux.rs:3400] wakelock: the logind idle/sleep inhibit did not come back either (org.freedesktop.DBus.Error.AccessDenied: Permission denied)
+[2026-12-17 15:17:54.802064 +00:00] INFO [src/platform/linux.rs:3347] wakelock: no session idle inhibitor answered, so the compositor may still blank this screen (org.gnome.SessionManager: The name is not activatable; org.freedesktop.PowerManagement: The name is not activatable)
+[2026-12-17 15:17:54.923039 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:18:10.667363 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 15:27:58.230166 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:27:58.230949 +00:00] INFO [src/platform/linux.rs:3387] wakelock: keepawake could not take the inhibit (org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable)
+[2026-12-17 15:27:58.231754 +00:00] INFO [src/platform/linux.rs:3400] wakelock: the logind idle/sleep inhibit did not come back either (org.freedesktop.DBus.Error.AccessDenied: Permission denied)
+[2026-12-17 15:27:58.232198 +00:00] INFO [src/platform/linux.rs:3347] wakelock: no session idle inhibitor answered, so the compositor may still blank this screen (org.gnome.SessionManager: The name is not activatable; org.freedesktop.PowerManagement: The name is not activatable)
+[2026-12-17 15:27:58.304105 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:28:02.760070 +00:00] ERROR [src/server/connection.rs:5483] Failed to turn on privacy mode. output 58 cannot be blacked out; another program may control it
+[2026-12-17 15:28:20.846715 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+exit=0 15:28:23
