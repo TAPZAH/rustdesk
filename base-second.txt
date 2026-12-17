@@ -1,0 +1,34 @@
++ ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -i /home/runner/w/vmkey -p 2222 root@127.0.0.1 'cd /root/e2e &&  E2E_KEYS=evdev E2E_CM_UID=$(id -u alice) RD_PW=e2eRDpw7 timeout 900 python3 case.py --case second --out /root/e2e/base-second.json'
+    0.015 fake CM listening on /tmp/RustDesk-1000/ipc_cm
+    0.020 watcher: LCtrl async state up at start
+    0.044 cm[0] server connected to the fake CM
+    0.044 cm[0] <- Login peer_id=e2eB keyboard=True authorized=False
+Exception in thread Thread-3 (reader):
+    1.025 cm[0] <- Close
+    1.025 cm[0] socket closed
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.14/threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/e2e/case.py", line 396, in reader
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/root/e2e/case.py", line 368, in send
+    self.sock.sendall(frame(msg.SerializeToString()))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 9] Bad file descriptor
+    5.038 check after_disconnect: LCtrl up
+   25.044 check after_disconnect_20s: LCtrl up
+Traceback (most recent call last):
+  File "/root/e2e/case.py", line 590, in <module>
+    main()
+    ~~~~^^
+  File "/root/e2e/case.py", line 495, in main
+    b.log_in()
+    ~~~~~~~~^^
+  File "/root/e2e/case.py", line 430, in log_in
+    raise RuntimeError(f"{self.name}: login error {self.login_error}")
+RuntimeError: e2eB: login error Wrong Password
