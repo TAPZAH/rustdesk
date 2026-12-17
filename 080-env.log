@@ -1,0 +1,9 @@
+145701 /usr/bin/rustdesk --service
+145749 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+145751 /usr/share/rustdesk/rustdesk --server
+145758 /usr/share/rustdesk/rustdesk --tray
+1
+DISPLAY=:0
+WAYLAND_DISPLAY=wayland-0
+XAUTHORITY=/run/user/1000/.mutter-Xwaylandauth.LBME03
+exit=0 15:27:56
