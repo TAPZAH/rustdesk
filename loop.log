@@ -10,3 +10,5 @@
 == 050-setup-base end 16:13:03
 == 060-base-default start 16:13:05
 == 060-base-default end 16:13:31
+== 061-base-cursor start 16:13:32
+== 061-base-cursor end 16:13:59
