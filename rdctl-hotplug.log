@@ -1,7 +1,8 @@
-[1797521335.38] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
-[1797521338.38] DONE 1 login
-[1797521338.82] PRIVACY PrvOnFailed 'output 58 cannot be blacked out; another program may control it' privacy_mode_impl_linux
-[1797521338.82] PRIVACY reply in 0.04s
-[1797521338.82] DONE 2 on
-[1797521346.64] DONE 3 pump 4
-[1797521350.83] DONE 4 close
+[1797522604.93] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797522607.93] DONE 1 login
+[1797522608.38] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797522608.38] PRIVACY reply in 0.05s
+[1797522608.38] DONE 2 on
+[1797522614.38] PRIVACY PrvOffUnknown '' privacy_mode_impl_linux
+[1797522616.47] DONE 3 pump 4
+[1797522621.02] DONE 4 close
