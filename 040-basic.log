@@ -1,0 +1,37 @@
+### base
+cat: /sys/kernel/debug/dri/vkms/crtc-0/crc/data: Input/output error
+SCREEN base SHOWN CRC samples=0 unique=0 top=
+INPUT base: 2 physical events reached a reader
+[1797520652.41] LOGIN error connection refused
+[1797520652.41] DONE 1 login
+[1797520652.51] NOCONN shot base
+[1797520652.51] DONE 2 shot base
+### on
+[1797520652.51] NOCONN on
+[1797520652.51] DONE 3 on
+SCREEN on SHOWN CRC samples=95 unique=6 top=     38 0x961f7c95      19 0xba3286cd      19 0x394f3a41 
+[1797520655.70] NOCONN shot on
+[1797520655.70] DONE 4 shot on
+INPUT on: 2 physical events reached a reader
+INPUT on: 4 events of a foreign uinput keyboard reached a reader
+### off
+[1797520662.70] NOCONN off
+[1797520662.70] DONE 5 off
+SCREEN off SHOWN CRC samples=96 unique=6 top=     38 0x4d31c831      19 0xe2618ee5      19 0xce4c74bd 
+[1797520665.88] NOCONN shot off
+[1797520665.88] DONE 6 shot off
+INPUT off: 2 physical events reached a reader
+[1797520667.70] DONE 7 close
+[2026-12-17 15:06:02.587258 +00:00] INFO [src/server/uinput.rs:1237] start uinput control service
+[2026-12-17 15:17:01.808794 +00:00] INFO [src/server/uinput.rs:1242] start uinput control service
+[2026-12-17 15:17:13.367658 +00:00] INFO [src/server/uinput.rs:1242] start uinput control service
+[2026-12-17 15:17:08.217674 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:17:19.797297 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:17:32.382128 +00:00] INFO [src/privacy_mode/linux/x11.rs:25] Privacy mode: X11 gamma unavailable: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:17:32.382488 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:17:32.383394 +00:00] INFO [src/platform/linux.rs:3387] wakelock: keepawake could not take the inhibit (org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable)
+[2026-12-17 15:17:32.384274 +00:00] INFO [src/platform/linux.rs:3400] wakelock: the logind idle/sleep inhibit did not come back either (org.freedesktop.DBus.Error.AccessDenied: Permission denied)
+[2026-12-17 15:17:32.384996 +00:00] INFO [src/platform/linux.rs:3347] wakelock: no session idle inhibitor answered, so the compositor may still blank this screen (org.gnome.SessionManager: The name is not activatable; org.freedesktop.PowerManagement: The name is not activatable)
+[2026-12-17 15:17:32.415624 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:17:32.416345 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+exit=0 15:17:50
