@@ -1,0 +1,34 @@
+### base
+SCREEN base SHOWN CRC samples=108 unique=4 top=     55 0x0b598eb0      31 0x485a328f      22 0xd8c2e802 
+INPUT base: 2 physical events reached a reader
+[1797520989.95] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797520992.95] DONE 1 login
+[1797520993.67] FRAME base 1024x768 mean=0.2148 age=0.1s frames 27
+[1797520993.67] DONE 2 shot base
+### on
+[1797520994.12] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797520994.12] PRIVACY reply in 0.04s
+[1797520994.12] DONE 3 on
+SCREEN on SHOWN CRC samples=107 unique=2 top=    107 0x4c4126bf       1  
+[1797520998.49] FRAME on 1024x768 mean=0.2148 age=0.0s frames 70
+[1797520998.49] DONE 4 shot on
+INPUT on: 0 physical events reached a reader
+INPUT on: 0 events of a foreign uinput keyboard reached a reader
+### off
+[1797521005.91] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797521005.91] PRIVACY reply in 0.01s
+[1797521005.91] DONE 5 off
+SCREEN off SHOWN CRC samples=107 unique=7 top=     38 0x3dcf3f48      35 0x4664855b      18 0xe7481066 
+[1797521010.17] FRAME off 1024x768 mean=0.2148 age=0.0s frames 168
+[1797521010.17] DONE 6 shot off
+INPUT off: 2 physical events reached a reader
+[1797521012.66] DONE 7 close
+[2026-12-17 15:09:44.731710 +00:00] INFO [src/server/uinput.rs:1237] start uinput control service
+[2026-12-17 15:22:36.788886 +00:00] INFO [src/server/uinput.rs:1242] start uinput control service
+[2026-12-17 15:22:48.778127 +00:00] INFO [src/server/uinput.rs:1242] start uinput control service
+[2026-12-17 15:23:14.117013 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:23:25.908647 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:23:09.854228 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:23:09.954797 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:23:32.660857 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+exit=0 15:23:35
