@@ -1,0 +1,21 @@
+### an output without gamma appears while privacy mode is on: privacy mode ends, the peer is told
+[1797520674.92] LOGIN ok Linux privacy_feature False impls [] displays ['1024x768']
+[1797520677.95] DONE 1 login
+[1797520678.38] PRIVACY PrvNotSupported 'Unsupported. 1 Multi-screen is not supported. 2 Please confirm the license is activated.' privacy_mode_impl_linux
+[1797520678.38] PRIVACY reply in 0.00s
+[1797520678.38] DONE 2 on
+SCREEN hotplug-on SHOWN CRC samples=120 unique=7 top=     55 0x5b01ad38      34 0xae14ecd3      17 0xf41d5783 
+[
+  {
+    "success": true
+  }
+]
+    "name": "Virtual-1",
+    "name": "HEADLESS-1",
+[1797520686.17] DONE 3 pump 4
+SCREEN hotplug-after SHOWN CRC samples=119 unique=9 top=     34 0x3d8be10d      19 0x00df0fea      18 0xdc6ecfcb 
+INPUT hotplug-after: 2 physical events reached a reader
+[1797520690.66] DONE 4 close
+[2026-12-17 15:16:57.661890 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+[2026-12-17 15:17:54.799318 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+exit=0 15:18:13

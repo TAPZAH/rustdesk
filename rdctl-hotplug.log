@@ -1,0 +1,7 @@
+[1797520674.92] LOGIN ok Linux privacy_feature False impls [] displays ['1024x768']
+[1797520677.95] DONE 1 login
+[1797520678.38] PRIVACY PrvNotSupported 'Unsupported. 1 Multi-screen is not supported. 2 Please confirm the license is activated.' privacy_mode_impl_linux
+[1797520678.38] PRIVACY reply in 0.00s
+[1797520678.38] DONE 2 on
+[1797520686.17] DONE 3 pump 4
+[1797520690.66] DONE 4 close
