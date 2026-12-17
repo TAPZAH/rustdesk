@@ -1,0 +1,61 @@
+### why the portal login does not finish
+TIME                          PID UID GID SIG     COREFILE EXE                                                                                          SIZE
+Thu 2026-12-17 15:08:30 UTC 16372   0   0 SIGABRT present  /root/src/target/release/build/libsodium-sys/127cd874fb791948/out/source/libsodium/conftest 19.5K
+Thu 2026-12-17 15:11:27 UTC 78427   0   0 SIGABRT present  /root/src/target/release/build/libsodium-sys/08896950c65153fc/out/source/libsodium/conftest 19.5K
+/home/alice/.local/share/logs/RustDesk/server/rustdesk_rCURRENT.log
+[2026-12-17 15:53:37.818864 +00:00] INFO [src/server.rs:672] DISPLAY=Ok(":1")
+[2026-12-17 15:53:38.168760 +00:00] ERROR [src/common.rs:728] test nat: Failed to connect to 127.0.0.1:21116: Connection refused (os error 111)
+[2026-12-17 15:53:41.181339 +00:00] WARN [src/common.rs:1656] HTTP POST to http://127.0.0.1:21114/api/sysinfo failed or 5xx (result: Err("reqwest::Error { kind: Request, url: \"http://127.0.0.1:21114/api/sysinfo\", source: hyper_util::client::legacy::Error(Connect, ConnectError(\"tcp connect error\"
+[2026-12-17 15:53:41.181534 +00:00] WARN [src/common.rs:1671] TCP proxy fallback also failed: Failed to connect to 127.0.0.1:21116: Connection refused (os error 111)
+[2026-12-17 15:53:41.185551 +00:00] WARN [src/common.rs:1656] HTTP POST to http://127.0.0.1:21114/api/heartbeat failed or 5xx (result: Err("reqwest::Error { kind: Request, url: \"http://127.0.0.1:21114/api/heartbeat\", source: hyper_util::client::legacy::Error(Connect, ConnectError(\"tcp connect err
+[2026-12-17 15:53:41.185684 +00:00] WARN [src/common.rs:1671] TCP proxy fallback also failed: Failed to connect to 127.0.0.1:21116: Connection refused (os error 111)
+[2026-12-17 15:53:41.185688 +00:00] WARN [src/hbbs_http/sync.rs:258] Heartbeat failed: reqwest::Error { kind: Request, url: "http://127.0.0.1:21114/api/heartbeat", source: hyper_util::client::legacy::Error(Connect, ConnectError("tcp connect error", 127.0.0.1:21114, Os { code: 111, kind: ConnectionRe
+[2026-12-17 15:53:43.169787 +00:00] WARN [src/common.rs:2896] No STUN server answered for IPv6 within 5000ms
+Dec 17 15:53:12 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:12 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:13 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:13 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:16 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:16 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:17 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:17 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:19 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:19 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:20 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:20 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:22 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:22 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:23 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:23 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:26 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:26 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:27 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:27 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:29 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:29 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:30 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:30 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:32 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:32 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:33 archlinux kwin_wayland[532]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:33 archlinux xdg-desktop-portal-kde[777]: AtSpiAdaptor::applicationInterface does not implement "GetApplicationBusAddress" "/org/a11y/atspi/accessible/root"
+Dec 17 15:53:33 archlinux rustdesk[150242]: flutter: model  closed
+Dec 17 15:53:33 archlinux rustdesk[150242]: [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: PlatformException(window_destroyed, The window has been destroyed, null, null)
+Dec 17 15:53:33 archlinux rustdesk[150242]: #0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:648)
+Dec 17 15:53:33 archlinux rustdesk[150242]: #1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:334)
+Dec 17 15:53:33 archlinux rustdesk[150242]: <asynchronous suspension>
+Dec 17 15:53:33 archlinux rustdesk[150242]: #2      WindowManager.setOpacity (package:window_manager/src/window_manager.dart:700)
+Dec 17 15:53:33 archlinux rustdesk[150242]: <asynchronous suspension>
+Dec 17 15:53:33 archlinux rustdesk[150242]: #3      hideCmWindow (package:flutter_hbb/main.dart:345)
+Dec 17 15:53:33 archlinux rustdesk[150242]: <asynchronous suspension>
+Dec 17 15:53:33 archlinux rustdesk[150242]: Attempted to set message handler on an FlBinaryMessenger without an engine
+Dec 17 15:53:33 archlinux rustdesk[150242]: Attempted to set message handler on an FlBinaryMessenger without an engine
+Dec 17 15:53:33 archlinux rustdesk[150242]: Attempted to set message handler on an FlBinaryMessenger without an engine
+KWin version: 6.8.4
+Qt Version: 6.12.1
+Compositing Type: OpenGL ES
+xdg-desktop-portal 1.22.2-1
+xdg-desktop-portal-kde 6.8.4-1
+pipewire 1:1.6.12-1
+kwin 6.8.4-2
+exit=0 16:13:44
