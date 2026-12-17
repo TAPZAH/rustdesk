@@ -1,0 +1,59 @@
+{
+ "case": "default",
+ "checks": {
+  "after_disconnect": {
+   "t": 5.03,
+   "lctrl_down": false
+  },
+  "after_disconnect_20s": {
+   "t": 25.034,
+   "lctrl_down": false
+  }
+ },
+ "permissions": {
+  "e2eA": []
+ },
+ "frames": {
+  "e2eA": 0
+ },
+ "cm_clients": [
+  {
+   "idx": 0,
+   "peer_id": "e2eA"
+  }
+ ],
+ "events": [
+  [
+   0.015,
+   "fake CM listening on /tmp/RustDesk-1000/ipc_cm"
+  ],
+  [
+   0.021,
+   "watcher: LCtrl async state up at start"
+  ],
+  [
+   0.041,
+   "cm[0] server connected to the fake CM"
+  ],
+  [
+   0.041,
+   "cm[0] <- Login peer_id=e2eA keyboard=True authorized=False"
+  ],
+  [
+   1.026,
+   "cm[0] <- Close"
+  ],
+  [
+   1.026,
+   "cm[0] socket closed"
+  ],
+  [
+   5.034,
+   "check after_disconnect: LCtrl up"
+  ],
+  [
+   25.039,
+   "check after_disconnect_20s: LCtrl up"
+  ]
+ ]
+}
