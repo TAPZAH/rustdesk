@@ -1,0 +1,31 @@
+### base
+SCREEN base BLACK mean=0.000219907
+INPUT base: 2 physical events reached a reader
+[1797520618.94] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797520648.91] EOF timed out
+[1797520648.91] DONE 1 login
+focus heading Share “Virtual-2” False
+press Share True
+[1797520654.97] NOCONN shot base
+[1797520654.97] DONE 2 shot base
+### on
+[1797520654.97] NOCONN on
+[1797520654.97] DONE 3 on
+SCREEN on SHOWN mean=0.348174
+[1797520656.75] NOCONN shot on
+[1797520656.75] DONE 4 shot on
+INPUT on: 2 physical events reached a reader
+INPUT on: 4 events of a foreign uinput keyboard reached a reader
+### off
+[1797520663.75] NOCONN off
+[1797520663.75] DONE 5 off
+SCREEN off SHOWN mean=0.348082
+[1797520665.52] NOCONN shot off
+[1797520665.52] DONE 6 shot off
+INPUT off: 2 physical events reached a reader
+[1797520667.35] DONE 7 close
+[2026-12-17 15:05:06.617016 +00:00] INFO [src/server/uinput.rs:1237] start uinput control service
+[2026-12-17 15:16:27.936849 +00:00] INFO [src/server/uinput.rs:1242] start uinput control service
+[2026-12-17 15:16:39.602961 +00:00] INFO [src/server/uinput.rs:1242] start uinput control service
+[2026-12-17 15:16:58.913465 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+exit=0 15:17:50
