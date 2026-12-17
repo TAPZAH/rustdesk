@@ -1,0 +1,26 @@
+### an output without gamma appears while privacy mode is on: privacy mode ends, the peer is told
+[1797521335.38] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797521338.38] DONE 1 login
+[1797521338.82] PRIVACY PrvOnFailed 'output 58 cannot be blacked out; another program may control it' privacy_mode_impl_linux
+[1797521338.82] PRIVACY reply in 0.04s
+[1797521338.82] DONE 2 on
+SCREEN hotplug-on SHOWN CRC samples=120 unique=9 top=     27 0x434a54fd      20 0xbdf62412      18 0x713ccdd5 
+[
+  {
+    "success": true
+  }
+]
+    "name": "Virtual-1",
+    "name": "HEADLESS-1",
+    "name": "HEADLESS-2",
+[1797521346.64] DONE 3 pump 4
+SCREEN hotplug-after SHOWN CRC samples=119 unique=8 top=     29 0xaa758d1d      24 0x994d5a65      22 0xc8174f78 
+INPUT hotplug-after: 2 physical events reached a reader
+[1797521350.83] DONE 4 close
+[2026-12-17 15:28:32.331494 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:32.372626 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:28:58.820530 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:58.857737 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:16:57.661890 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+[2026-12-17 15:17:54.799318 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+exit=0 15:29:13
