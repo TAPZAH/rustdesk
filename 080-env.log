@@ -1,0 +1,8 @@
+Failed to start xdg-desktop-portal.service: Unit xdg-desktop-portal.service not found.
+146988 /usr/bin/rustdesk --service
+147073 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+147075 /usr/share/rustdesk/rustdesk --server
+1
+DISPLAY=:0
+XAUTHORITY=/home/alice/.Xauthority
+exit=0 15:27:51
