@@ -1,14 +1,14 @@
-[1797520618.94] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
-[1797520648.91] EOF timed out
-[1797520648.91] DONE 1 login
-[1797520654.97] NOCONN shot base
-[1797520654.97] DONE 2 shot base
-[1797520654.97] NOCONN on
-[1797520654.97] DONE 3 on
-[1797520656.75] NOCONN shot on
-[1797520656.75] DONE 4 shot on
-[1797520663.75] NOCONN off
-[1797520663.75] DONE 5 off
-[1797520665.52] NOCONN shot off
-[1797520665.52] DONE 6 shot off
-[1797520667.35] DONE 7 close
+[1797521285.31] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797521315.31] EOF timed out
+[1797521315.31] DONE 1 login
+[1797521315.45] NOCONN shot base
+[1797521315.45] DONE 2 shot base
+[1797521315.45] NOCONN on
+[1797521315.45] DONE 3 on
+[1797521317.31] NOCONN shot on
+[1797521317.31] DONE 4 shot on
+[1797521324.63] NOCONN off
+[1797521324.63] DONE 5 off
+[1797521326.37] NOCONN shot off
+[1797521326.37] DONE 6 shot off
+[1797521328.20] DONE 7 close
