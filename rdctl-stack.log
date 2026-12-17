@@ -1,0 +1,10 @@
+[1797520791.11] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797520797.71] EOF peer closed the connection
+[1797520797.71] DONE 1 login
+[1797520831.17] NOCONN on
+[1797520831.17] DONE 2 on
+[1797520839.72] NOCONN shot stack-remote
+[1797520839.72] DONE 3 shot stack-remote
+[1797520839.73] NOCONN off
+[1797520839.73] DONE 4 off
+[1797520846.52] DONE 5 close
