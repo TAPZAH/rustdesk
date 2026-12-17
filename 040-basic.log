@@ -1,0 +1,36 @@
+### base
+SCREEN base SHOWN CRC samples=120 unique=8 top=     36 0xece36d0b      32 0xc2d61a99      15 0x21c48a1f 
+INPUT base: 2 physical events reached a reader
+[1797520617.78] LOGIN ok Linux privacy_feature False impls [] displays ['1024x768']
+[1797520620.78] DONE 1 login
+[1797520621.53] FRAME base 1024x768 mean=0.1494 age=0.1s frames 27
+[1797520621.53] DONE 2 shot base
+### on
+[1797520621.93] PRIVACY PrvNotSupported 'Unsupported. 1 Multi-screen is not supported. 2 Please confirm the license is activated.' privacy_mode_impl_linux
+[1797520621.93] PRIVACY reply in 0.00s
+[1797520621.93] DONE 3 on
+SCREEN on SHOWN CRC samples=120 unique=9 top=     42 0x563e3be3      18 0x9b19dcf7      18 0x6b6ad504 
+[1797520626.16] FRAME on 1024x768 mean=0.1494 age=0.0s frames 68
+[1797520626.16] DONE 4 shot on
+INPUT on: 2 physical events reached a reader
+INPUT on: 4 events of a foreign uinput keyboard reached a reader
+### off
+[1797520633.59] PRIVACY PrvNotSupported 'Unsupported. 1 Multi-screen is not supported. 2 Please confirm the license is activated.' privacy_mode_impl_linux
+[1797520633.59] PRIVACY reply in 0.00s
+[1797520633.59] DONE 5 off
+SCREEN off SHOWN CRC samples=119 unique=7 top=     53 0x1d855bf2      37 0x0406a033      14 0x39524ed4 
+[1797520637.86] FRAME off 1024x768 mean=0.1494 age=0.0s frames 169
+[1797520637.86] DONE 6 shot off
+INPUT off: 2 physical events reached a reader
+[1797520640.10] DONE 7 close
+[2026-12-17 15:05:35.258522 +00:00] INFO [src/server/uinput.rs:1237] start uinput control service
+[2026-12-17 15:16:24.421071 +00:00] INFO [src/server/uinput.rs:1242] start uinput control service
+[2026-12-17 15:16:36.076076 +00:00] INFO [src/server/uinput.rs:1242] start uinput control service
+[2026-12-17 15:16:57.661890 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+[2026-12-17 15:16:57.662240 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:16:57.663140 +00:00] INFO [src/platform/linux.rs:3387] wakelock: keepawake could not take the inhibit (org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable)
+[2026-12-17 15:16:57.664042 +00:00] INFO [src/platform/linux.rs:3400] wakelock: the logind idle/sleep inhibit did not come back either (org.freedesktop.DBus.Error.AccessDenied: Permission denied)
+[2026-12-17 15:16:57.664469 +00:00] INFO [src/platform/linux.rs:3347] wakelock: no session idle inhibitor answered, so the compositor may still blank this screen (org.gnome.SessionManager: The name is not activatable; org.freedesktop.PowerManagement: The name is not activatable)
+[2026-12-17 15:16:57.786033 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:17:20.105273 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+exit=0 15:17:23
