@@ -1,0 +1,23 @@
+[1797521304.08] LOGIN error connection refused
+[1797521304.08] DONE 1 login
+[1797521304.45] NOCONN on
+[1797521304.45] DONE 2 on
+SCREEN killed-on SHOWN CRC samples=96 unique=6 top=     38 0x65457c07      19 0x79e74ccd      19 0x6195f2d4 
+INPUT killed-on: 2 physical events reached a reader
+15:28:29.618920219
+[1797521309.61] NOCONN pump 2
+[1797521309.61] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN CRC samples=96 unique=5 top=     39 0xd0c3ae61      19 0xecbd021f      19 0xd41320b2 
+[1797521318.62] DONE 4 close
+147883 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+147885 /usr/share/rustdesk/rustdesk --server
+[2026-12-17 15:17:08.217674 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:17:19.797297 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:17:32.382128 +00:00] INFO [src/privacy_mode/linux/x11.rs:25] Privacy mode: X11 gamma unavailable: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:18:01.729924 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:18:15.026110 +00:00] INFO [src/privacy_mode/linux/x11.rs:25] Privacy mode: X11 gamma unavailable: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:27:46.235882 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:28:00.574196 +00:00] INFO [src/privacy_mode/linux/x11.rs:25] Privacy mode: X11 gamma unavailable: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:28:30.183974 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+exit=0 15:28:41
