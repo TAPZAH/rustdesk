@@ -1,0 +1,23 @@
+Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::server::uinput::service] start uinput control service
+Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::server::uinput::service] start uinput keyboard service
+Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::server::uinput::service] start uinput mouse service
+Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::ipc] Started ipc_uinput_keyboard server at path: /tmp/RustDesk-service/ipc_uinput_keyboard
+Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::ipc] Started ipc_uinput_mouse server at path: /tmp/RustDesk-service/ipc_uinput_mouse
+Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::ipc] Started ipc_uinput_control server at path: /tmp/RustDesk-service/ipc_uinput_control
+Dec 17 16:12:48 ubuntu rustdesk[10365]: [2026-12-17T16:12:48Z INFO  librustdesk::server::uinput::service] Create uinput mouce with rng_x: (0, 1920), rng_y: (0, 1080)
+Dec 17 16:13:06 ubuntu rustdesk[10410]: [2026-12-17T16:13:06Z INFO  librustdesk::server::connection] #470 Connection closed: Reset by the peer
+Dec 17 16:13:34 ubuntu rustdesk[10410]: [2026-12-17T16:13:34Z INFO  librustdesk::server::connection] #471 Connection closed: Reset by the peer
+Dec 17 16:14:02 ubuntu rustdesk[10410]: [2026-12-17T16:14:02Z INFO  librustdesk::server::connection] #472 Connection closed: Reset by the peer
+Dec 17 16:14:30 ubuntu rustdesk[10410]: [2026-12-17T16:14:30Z INFO  librustdesk::server::connection] #473 Connection closed: Reset by the peer
+Dec 17 16:14:57 ubuntu rustdesk[12386]: [2026-12-17T16:14:57Z INFO  librustdesk::server::uinput::service] start uinput control service
+Dec 17 16:14:57 ubuntu rustdesk[12386]: [2026-12-17T16:14:57Z INFO  librustdesk::server::uinput::service] start uinput mouse service
+Dec 17 16:14:57 ubuntu rustdesk[12386]: [2026-12-17T16:14:57Z INFO  librustdesk::server::uinput::service] start uinput keyboard service
+Dec 17 16:14:57 ubuntu rustdesk[12386]: [2026-12-17T16:14:57Z INFO  librustdesk::ipc] Started ipc_uinput_keyboard server at path: /tmp/RustDesk-service/ipc_uinput_keyboard
+Dec 17 16:14:57 ubuntu rustdesk[12386]: [2026-12-17T16:14:57Z INFO  librustdesk::ipc] Started ipc_uinput_mouse server at path: /tmp/RustDesk-service/ipc_uinput_mouse
+Dec 17 16:14:57 ubuntu rustdesk[12386]: [2026-12-17T16:14:57Z INFO  librustdesk::ipc] Started ipc_uinput_control server at path: /tmp/RustDesk-service/ipc_uinput_control
+Dec 17 16:14:58 ubuntu rustdesk[12386]: [2026-12-17T16:14:58Z INFO  librustdesk::server::uinput::service] Create uinput mouce with rng_x: (0, 1920), rng_y: (0, 1080)
+Dec 17 16:15:15 ubuntu rustdesk[12431]: [2026-12-17T16:15:15Z INFO  librustdesk::server::connection] #455 Connection closed: Reset by the peer
+Dec 17 16:15:44 ubuntu rustdesk[12431]: [2026-12-17T16:15:44Z INFO  librustdesk::server::connection] #456 Connection closed: Reset by the peer
+Dec 17 16:16:12 ubuntu rustdesk[12431]: [2026-12-17T16:16:12Z INFO  librustdesk::server::connection] #457 Connection closed: Reset by the peer
+Dec 17 16:16:40 ubuntu rustdesk[12431]: [2026-12-17T16:16:40Z INFO  librustdesk::server::connection] #458 Connection closed: Reset by the peer
+Dec 17 16:17:08 ubuntu rustdesk[12431]: [2026-12-17T16:17:08Z INFO  librustdesk::server::connection] #459 Connection closed: Reset by the peer
