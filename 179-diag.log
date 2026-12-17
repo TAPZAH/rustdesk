@@ -1,0 +1,44 @@
+### why the CM goes away (last attempt)
+Dec 17 16:16:36 archlinux rustdesk[155153]: Failed to read XDG desktop portal settings: GDBus.Error:org.freedesktop.portal.Error.NotFound: Requested setting not found
+Dec 17 16:16:36 archlinux rustdesk[155153]: Failed to read XDG desktop portal settings: GDBus.Error:org.freedesktop.portal.Error.NotFound: Requested setting not found
+Dec 17 16:16:36 archlinux rustdesk[155153]: Try setting transparent
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: launch args: [--cm]
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: --cm started
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: initializing FFI cm
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: _appType:cm,info1-id:3dba61560d3146e1bbfe37db2cac6957,info2-name:Arch Linux,dir:/home/alice/Documents
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: _globalFFI init
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler callback_query_onlines address book peer
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler load_address_book_peers address book peer
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler callback_query_onlines group peer
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler load_group_peers group peer
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler callback_query_onlines recent peer
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler load_recent_peers recent peer
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler callback_query_onlines fav peer
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler load_fav_peers fav peer
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler callback_query_onlines discovered peer
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler load_lan_peers discovered peer
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: _globalFFI init end
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler theme theme
+Dec 17 16:16:36 archlinux rustdesk[155153]: flutter: registerEventHandler language language
+Dec 17 16:16:42 archlinux rustdesk[155153]: flutter: model  closed
+Dec 17 16:16:42 archlinux rustdesk[155153]: Attempted to set message handler on an FlBinaryMessenger without an engine
+Dec 17 16:16:42 archlinux rustdesk[155153]: Attempted to set message handler on an FlBinaryMessenger without an engine
+Dec 17 16:16:42 archlinux rustdesk[155153]: Attempted to set message handler on an FlBinaryMessenger without an engine
+/home/alice/.local/share/logs/RustDesk/cm/rustdesk_rCURRENT.log
+[2026-12-17 16:16:36.715314 +00:00] INFO [src/ipc.rs:786] Started ipc_cm server at path: /tmp/RustDesk-1000/ipc_cm
+[2026-12-17 16:16:36.715803 +00:00] INFO [src/ipc.rs:786] Started ipc_pa server at path: /tmp/RustDesk-1000/ipc_pa
+[2026-12-17 16:16:36.815414 +00:00] DEBUG [src/ui_cm_interface.rs:880] Got new connection
+[2026-12-17 16:16:36.815482 +00:00] DEBUG [src/ui_cm_interface.rs:832] ipc task begin
+### A/B: the unmodified nightly library, same login
+8c06bbb83c00e4f8fe53fd9f586855e792455b77a8b6d13f4f01fa060a95907c  usr/share/rustdesk/lib/librustdesk.so
+155776 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+155778 /usr/share/rustdesk/rustdesk --server
+shot kde-nightly-3s: mean=0.60749
+shot kde-nightly-9s: mean=0.607497
+[1797524306.25] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797524306.25] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[2026-12-17 16:18:26.277067 +00:00] INFO [src/server/wayland.rs:467] update mouse resolution: (0, 2944), (0, 1080)
+[2026-12-17 16:18:32.551748 +00:00] WARN [src/server/connection.rs:3019] ipc to connection manager exit: reset by the peer
+### back to the PR library
+60eff38c3b67384b5dc5249d50a151c637beeb6dc33c9083ca84a6cb00e14e17  /usr/share/rustdesk/lib/librustdesk.so
+exit=0 16:19:07
