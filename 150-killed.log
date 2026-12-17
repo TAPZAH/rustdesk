@@ -1,0 +1,26 @@
+[1797522578.51] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797522581.54] DONE 1 login
+[1797522582.01] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797522582.01] PRIVACY reply in 0.04s
+[1797522582.01] DONE 2 on
+SCREEN killed-on BLACK CRC samples=88 unique=2 top=     88 0x4c4126bf       1  
+INPUT killed-on: 0 physical events reached a reader
+15:49:47.512284413
+[1797522587.51] EOF peer closed the connection
+[1797522587.51] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN CRC samples=119 unique=6 top=     54 0x032b4d5c      48 0xb19b051c       7 0x99282fe7 
+[1797522597.00] DONE 4 close
+165946 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+165948 /usr/share/rustdesk/rustdesk --server
+[2026-12-17 15:28:02.759481 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:02.799652 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:28:32.331494 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:32.372626 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:28:58.820530 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:58.857737 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:49:12.362624 +00:00] INFO [src/server/uinput/privacy.rs:66] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:49:24.162847 +00:00] INFO [src/server/uinput/privacy.rs:84] Privacy mode: released local input
+[2026-12-17 15:16:57.661890 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+[2026-12-17 15:17:54.799318 +00:00] INFO [src/privacy_mode/linux/wayland.rs:314] Privacy mode: Wayland gamma unavailable: Could not find wayland compositor
+exit=0 15:50:00
