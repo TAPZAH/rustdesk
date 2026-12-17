@@ -1,0 +1,9 @@
+pacman=0
+(2/3) Arming ConditionNeedsUpdate...
+(3/3) Updating icon theme caches...
+active
+Running as unit: rdbuild.service; invocation ID: c5d201b2b8e74e5492654dec1775da01
+    Updating git submodule `https://github.com/rustdesk-org/externals.git`
+    Updating git repository `https://github.com/rustdesk-org/rust-webm`
+    Updating git submodule `https://chromium.googlesource.com/webm/libwebm`
+exit=0 15:05:46
