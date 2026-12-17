@@ -1,0 +1,20 @@
+focus check box Virtual-2 True
+press Share True
+[1797522610.14] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797522616.50] EOF peer closed the connection
+[1797522616.50] DONE 1 login
+[1797522616.55] NOCONN on
+[1797522616.55] DONE 2 on
+SCREEN killed-on SHOWN mean=0.501703
+INPUT killed-on: 2 physical events reached a reader
+15:50:20.317409896
+[1797522620.33] NOCONN pump 2
+[1797522620.33] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN mean=0.501703
+[1797522627.95] DONE 4 close
+148297 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+148299 /usr/share/rustdesk/rustdesk --server
+[2026-12-17 15:21:05.207025 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 15:31:40.606989 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+exit=0 15:50:31
