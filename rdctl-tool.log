@@ -1,17 +1,16 @@
-[1797520722.78] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
-[1797520725.79] DONE 1 login
-[1797520726.23] PRIVACY PrvOnFailed 'gammastep controls the screen colours; close it to use privacy mode' privacy_mode_impl_linux
-[1797520726.23] PRIVACY reply in 0.04s
-[1797520726.23] DONE 2 on
-[1797520733.22] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
-[1797520733.22] PRIVACY reply in 0.04s
-[1797520733.22] DONE 3 on
-[1797520736.86] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
-[1797520736.86] PRIVACY reply in 0.00s
-[1797520736.86] DONE 4 off
-[1797520743.85] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
-[1797520743.85] PRIVACY reply in 0.04s
-[1797520743.85] DONE 5 on
-[1797520749.85] PRIVACY PrvOffUnknown '' privacy_mode_impl_linux
-[1797520751.90] DONE 6 pump 4
-[1797520756.46] DONE 7 close
+[1797521348.03] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797521351.03] DONE 1 login
+[1797521351.51] PRIVACY PrvOnFailed 'gammastep controls the screen colours; close it to use privacy mode' privacy_mode_impl_linux
+[1797521351.51] PRIVACY reply in 0.04s
+[1797521351.51] DONE 2 on
+[1797521358.44] PRIVACY PrvOnFailed 'output 73 cannot be blacked out; another program may control it' privacy_mode_impl_linux
+[1797521358.44] PRIVACY reply in 0.04s
+[1797521358.44] DONE 3 on
+[1797521362.12] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797521362.12] PRIVACY reply in 0.00s
+[1797521362.12] DONE 4 off
+[1797521369.04] PRIVACY PrvOnFailed 'output 73 cannot be blacked out; another program may control it' privacy_mode_impl_linux
+[1797521369.04] PRIVACY reply in 0.04s
+[1797521369.04] DONE 5 on
+[1797521377.58] DONE 6 pump 4
+[1797521382.46] DONE 7 close
