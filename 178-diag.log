@@ -1,0 +1,44 @@
+### login without the picker hook
+shot kde-diag-3s: mean=0.607491
+              [combo box] '1920 × 1080'
+                [text] ''
+            [check box] 'Share region'
+              [label] 'Share region'
+              [check box] ''
+              [label] 'Crops a specific area of your screens'
+              [label] 'Resolution:'
+              [combo box] '1920 × 1080'
+                [text] ''
+            [check box] 'Share virtual screen'
+              [label] 'Share virtual screen'
+              [check box] ''
+              [label] 'Create a virtual screen, then share'
+              [label] 'Resolution:'
+              [combo box] '1920 × 1080'
+                [text] ''
+            [separator] ''
+            [label] 'Windows'
+            [separator] ''
+          [scroll bar] ''
+          [scroll bar] ''
+        [separator] ''
+        [filler] ''
+          [filler] ''
+          [filler] ''
+            [check box] 'Allow the application to do this without asking next time'
+          [panel] ''
+            [button] 'Share'
+            [button] 'Cancel'
+nodes 74
+shot kde-diag-8s: mean=0.50407
+[application] 'xdg-desktop-portal-kde'
+nodes 1
+shot kde-diag-20s: mean=0.50407
+[1797524196.48] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797524203.22] EOF peer closed the connection
+[1797524203.22] DONE 1 login
+[1797524196.48] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797524203.22] EOF peer closed the connection
+[1797524203.22] DONE 1 login
+[1797524221.18] DONE 2 close
+exit=0 16:17:04
