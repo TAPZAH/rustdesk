@@ -1,0 +1,32 @@
+[1797521319.52] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797521322.53] DONE 1 login
+[1797521323.01] PRIVACY PrvOnFailed 'output 73 cannot be blacked out; another program may control it' privacy_mode_impl_linux
+[1797521323.01] PRIVACY reply in 0.04s
+[1797521323.01] DONE 2 on
+SCREEN killed-on SHOWN CRC samples=119 unique=4 top=     59 0x0393e59a      41 0xc78daea4      19 0xd00bf2ce 
+INPUT killed-on: 2 physical events reached a reader
+15:28:48.654188161
+[1797521328.65] EOF peer closed the connection
+[1797521328.65] NOCONN pump 2
+[1797521328.65] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN CRC samples=120 unique=6 top=     55 0x358f6d81      18 0xd7ab1dd7      18 0x36ab0cb1 
+[1797521338.39] DONE 4 close
+149637 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+149639 /usr/share/rustdesk/rustdesk --server
+[2026-12-17 15:17:48.222028 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:18:00.259621 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:18:18.331010 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:18:23.963794 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:18:46.245052 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:18:46.295039 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:18:53.236031 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:18:56.878880 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:19:03.863049 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:19:09.908026 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:28:13.533045 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:13.568038 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:28:43.025029 +00:00] INFO [src/server/uinput/privacy.rs:47] Privacy mode: blocked 3 local input devices
+[2026-12-17 15:28:43.064057 +00:00] INFO [src/server/uinput/privacy.rs:63] Privacy mode: released local input
+[2026-12-17 15:19:09.866088 +00:00] ERROR [src/privacy_mode/linux.rs:268] Privacy mode turned off: output 73 can no longer be blacked out
+exit=0 15:29:01
