@@ -1,0 +1,32 @@
++ source /home/runner/w/src/e2e/stuckkeys/wl/common.sh
+++ W=/home/runner/w
+++ SRC=/home/runner/w/src
+++ OSPW=e2epass1
+++ RDPW=e2eRDpw7
+++ SSHO='-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -i /home/runner/w/vmkey'
++ cd /home/runner/w
+++ gh run list -R rustdesk/rustdesk --branch e2e/stuckkeys2 --workflow e2e-stuckkeys-linux-drm.yml --limit 1 --json databaseId --jq '.[0].databaseId'
++ RUN=50095228715
++ echo 'build run 50095228715'
+build run 50095228715
+++ gh run view 50095228715 -R rustdesk/rustdesk --json status --jq .status
++ '[' completed = completed ']'
++ gh run view 50095228715 -R rustdesk/rustdesk --json conclusion,jobs --jq '.conclusion, (.jobs[] | "\(.name) \(.conclusion)")'
+success
+linux lib pr success
+linux lib base success
++ for v in base pr
++ rm -rf /home/runner/w/drm-base
++ gh run download 50095228715 -R rustdesk/rustdesk -n linux-drm-lib-base -D /home/runner/w/drm-base
++ sha256sum /home/runner/w/drm-base/liblibrustdesk.so
+47b7ab3e52c600871fb6c4c7ed13cc492756933579895a5efe5d8fdefaf1edce  /home/runner/w/drm-base/liblibrustdesk.so
++ vmcp /home/runner/w/drm-base/liblibrustdesk.so root@127.0.0.1:/root/drm-base.so
++ scp -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -i /home/runner/w/vmkey -P 2222 /home/runner/w/drm-base/liblibrustdesk.so root@127.0.0.1:/root/drm-base.so
++ for v in base pr
++ rm -rf /home/runner/w/drm-pr
++ gh run download 50095228715 -R rustdesk/rustdesk -n linux-drm-lib-pr -D /home/runner/w/drm-pr
++ sha256sum /home/runner/w/drm-pr/liblibrustdesk.so
+d47855fdcd4b08b652a66a13dfd440a9c7c247ffc78eb715eba72170091b705f  /home/runner/w/drm-pr/liblibrustdesk.so
++ vmcp /home/runner/w/drm-pr/liblibrustdesk.so root@127.0.0.1:/root/drm-pr.so
++ scp -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR -o ConnectTimeout=5 -i /home/runner/w/vmkey -P 2222 /home/runner/w/drm-pr/liblibrustdesk.so root@127.0.0.1:/root/drm-pr.so
+exit=0 16:12:28
