@@ -1,0 +1,13 @@
+### another program resets the gamma while privacy mode is on
+[1797520695.05] LOGIN error connection refused
+[1797520695.05] DONE 1 login
+[1797520695.42] NOCONN on
+[1797520695.42] DONE 2 on
+SCREEN gamma-on SHOWN CRC samples=96 unique=6 top=     38 0x869b94f4      19 0xaab66eac      19 0x41cd8928 
+CRC samples=39 unique=3 top=     38 0x5a470e0c       1 0x5e9780df       1  
+SCREEN gamma-rewritten SHOWN CRC samples=96 unique=4 top=     57 0x6b1980ba      20 0x41064fd6      19 0x6fc90e69 
+[1797520703.52] NOCONN off
+[1797520703.52] DONE 3 off
+SCREEN gamma-off SHOWN CRC samples=96 unique=6 top=     38 0x8de8fc1c      19 0x959a4205      19 0x914accd6 
+[1797520706.70] DONE 4 close
+exit=0 15:18:29
