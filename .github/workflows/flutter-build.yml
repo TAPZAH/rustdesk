@@ -200,16 +200,15 @@ jobs:
               vcpkg-triplet: x64-windows-static,
               build-args: "--vram",
             }
-          - {
-              target: aarch64-pc-windows-msvc,
-              os: windows-11-arm,
-              arch: aarch64,
-              flutter-arch: arm64,
-              vcpkg-triplet: arm64-windows-static,
-              # vram is x86/x64-only (NVENC needs CUDA, Intel MediaSDK needs __rdtsc);
-              # no NV/Intel/AMD hardware exists on Windows-on-ARM, so vram stays disabled here.
-              build-args: "",
-            }
+          # KrossExam: Windows ARM64 drop. This fork builds the x64 client only.
+          # - {
+          #     target: aarch64-pc-windows-msvc,
+          #     os: windows-11-arm,
+          #     arch: aarch64,
+          #     flutter-arch: arm64,
+          #     vcpkg-triplet: arm64-windows-static,
+          #     build-args: "",
+          #   }
     steps:
       - name: Export GitHub Actions cache environment variables
         if: ${{ !inputs.upload-artifact }}
@@ -238,6 +237,13 @@ jobs:
         uses: KyleMayes/install-llvm-action@ebc0426251bc40c7cd31162802432c68818ab8f0 # v2.0.9
         with:
           version: ${{ env.LLVM_VERSION }}
+
+      - name: "Windows: put unzip on PATH for flutter-action"
+        # subosito/flutter-action unpacks the SDK with `unzip`, which the runner's bash does
+        # not always find; Git for Windows ships it under usr\bin.
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: Add-Content -Path $env:GITHUB_PATH -Value 'C:\Program Files\Git\usr\bin'
 
       - name: Install flutter
         id: flutter
@@ -295,7 +301,11 @@ jobs:
           # The `main` release is re-uploaded in place: a new engine needs its hash here.
           if ((Get-FileHash windows-x64-release.zip -Algorithm SHA256).Hash -ne 'ec8cabf36ee4ff24c8d98de25b00e70781eb03876265aee84d0fe554a110036e') { throw 'windows-x64-release.zip: SHA-256 mismatch' }
           Expand-Archive -Path windows-x64-release.zip -DestinationPath windows-x64-release
-          mv -Force windows-x64-release/*  C:/hostedtoolcache/windows/flutter/stable-${{ env.FLUTTER_VERSION }}-x64/bin/cache/artifacts/engine/windows-x64-release/
+          # KrossExam: the SDK path layout varies between runner images, so derive it from the
+          # action output instead of the old hostedtoolcache\...\stable-<ver>-x64 path.
+          $flutterRoot = "${{ steps.flutter.outputs['CACHE-PATH'] }}"
+          if (-not $flutterRoot) { $flutterRoot = Split-Path (Split-Path (Get-Command flutter).Source) }
+          mv -Force windows-x64-release/* "$flutterRoot/bin/cache/artifacts/engine/windows-x64-release/"
 
       - name: Patch flutter
         # x64 stays on Flutter 3.24.5, which needs the dropdown filter patch.
