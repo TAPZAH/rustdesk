@@ -1,0 +1,63 @@
+session 1
+focus heading Share “Virtual-2” False
+press Share True
+[1797522638.61] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797522668.60] EOF timed out
+[1797522668.60] DONE 1 login lock
+[1797522668.72] NOCONN on
+[1797522668.72] DONE 2 on
+SCREEN lock-on SHOWN mean=0.615327
+[1797522672.60] DONE 3 close
+1797522671.613823015 mean=0.615319 locked=no  <- first SHOWN
+1797522672.082836637 mean=0.615327 locked=no
+1797522672.367538224 mean=0.615319 locked=no
+1797522672.650029001 mean=0.615319 locked=no
+1797522672.918405172 mean=0.615327 locked=no
+1797522673.181002830 mean=0.615327 locked=no
+1797522673.463628187 mean=0.615319 locked=no
+1797522673.758544051 mean=0.615327 locked=no
+1797522674.030335649 mean=0.615327 locked=no
+1797522674.319440573 mean=0.615319 locked=no
+1797522674.596539840 mean=0.615319 locked=no
+1797522674.876340938 mean=0.615327 locked=no
+1797522675.147494518 mean=0.615327 locked=no
+1797522675.410654787 mean=0.615319 locked=no
+1797522675.674235316 mean=0.615319 locked=no
+1797522675.953235224 mean=0.615327 locked=no
+1797522676.219391883 mean=0.615319 locked=no
+1797522676.505120425 mean=0.615319 locked=no
+1797522676.771544398 mean=0.615327 locked=no
+1797522677.055643647 mean=0.615327 locked=no
+1797522677.320125703 mean=0.615319 locked=no
+1797522677.611738835 mean=0.615319 locked=no
+1797522677.892124973 mean=0.615327 locked=no
+1797522678.179900401 mean=0.615327 locked=no
+1797522678.446804234 mean=0.615319 locked=no
+1797522678.732062110 mean=0.615327 locked=no
+1797522678.993880400 mean=0.615327 locked=no
+1797522679.270400437 mean=0.615319 locked=no
+1797522679.540333919 mean=0.615319 locked=no
+1797522679.818152026 mean=0.615327 locked=no
+1797522680.112349297 mean=0.615327 locked=no
+1797522680.394374244 mean=0.615319 locked=no
+1797522680.688535985 mean=0.615319 locked=no
+1797522680.961108072 mean=0.615327 locked=no
+1797522681.262274543 mean=0.615319 locked=no
+1797522681.534851150 mean=0.615319 locked=no
+1797522681.839985956 mean=0.615327 locked=no
+1797522682.102463892 mean=0.615327 locked=no
+1797522682.390616618 mean=0.615319 locked=no
+1797522682.696016458 mean=0.615319 locked=no
+SCREEN lock-after SHOWN mean=0.615327
+LockedHint=no
+[2026-12-17 15:21:05.285027 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:21:08.689289 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 15:28:05.283908 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:29:26.859706 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:31:40.606989 +00:00] INFO [src/privacy_mode/linux/kwin.rs:38] Privacy mode: unavailable on KWin with DRM screen capture
+[2026-12-17 15:31:40.607498 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:31:40.683069 +00:00] INFO [src/server/connection.rs:5114] Option update: OptionMessage { image_quality: NotSet, lock_after_session_end: NotSet, show_remote_cursor: NotSet, privacy_mode: NotSet, block_input: NotSet, custom_image_quality: 0, disable_audio: Yes, disable_clipboard: NotSet, enable_file_transfer: NotSet, supported_decoding: MessageField(Some(SupportedDecoding { ability_vp9: 0, ability_h264: 0, ability_h265: 0, prefer: VP8, ability_vp8: 1, ability_av1: 0, i444: MessageField(None), prefer_chroma: I420, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } })), custom_fps: 0, disable_keyboard: NotSet, follow_remote_cursor: NotSet, follow_remote_window: NotSet, disable_camera: NotSet, terminal_persistent: NotSet, show_my_cursor: NotSet, special_fields: SpecialFields { unknown_fields: UnknownFields { fields: None }, cached_size: CachedSize { size: 0 } } }
+[2026-12-17 15:32:21.033303 +00:00] INFO [src/server/connection.rs:6962] drop wakelock
+[2026-12-17 15:49:15.740090 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+[2026-12-17 15:50:38.575502 +00:00] INFO [src/platform/mod.rs:142] new wakelock, require display on: true
+exit=0 15:51:27
