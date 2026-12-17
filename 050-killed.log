@@ -1,0 +1,19 @@
+[1797520675.69] LOGIN error connection refused
+[1797520675.69] DONE 1 login
+[1797520676.06] NOCONN on
+[1797520676.06] DONE 2 on
+SCREEN killed-on SHOWN CRC samples=95 unique=4 top=     57 0x2acad255      37 0xa35e728b       1 0x8f7388d3 
+INPUT killed-on: 2 physical events reached a reader
+15:18:01.235318900
+[1797520681.23] NOCONN pump 2
+[1797520681.23] DONE 3 pump 2
+INPUT killed-2s: 2 physical events reached a reader
+SCREEN killed-5s SHOWN CRC samples=96 unique=4 top=     57 0x97aefd6f      20 0x73a43070      19 0x5f89ca28 
+[1797520690.24] DONE 4 close
+141200 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+141202 /usr/share/rustdesk/rustdesk --server
+[2026-12-17 15:17:08.217674 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:17:19.797297 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:17:32.382128 +00:00] INFO [src/privacy_mode/linux/x11.rs:25] Privacy mode: X11 gamma unavailable: X11 setup failed: 'Authorization required, but no authorization protocol specified
+[2026-12-17 15:18:01.729924 +00:00] WARN [src/privacy_mode/linux.rs:118] Privacy mode: stale state check failed: X11 setup failed: 'Authorization required, but no authorization protocol specified
+exit=0 15:18:13
