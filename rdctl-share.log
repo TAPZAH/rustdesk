@@ -1,0 +1,12 @@
+[1797524475.08] MSGBOX nook-nocancel-hasclose Wayland Please Select the screen to be shared(Operate on the peer side).
+[1797524480.04] LOGIN ok Linux privacy_feature True impls [['privacy_mode_impl_linux', 'privacy_mode_impl_mag_tip']] displays ['1024x768']
+[1797524483.05] DONE 1 login
+[1797524489.87] FRAME base 1024x768 mean=0.4818 age=0.1s frames 23
+[1797524489.87] DONE 2 shot base
+[1797524492.03] PRIVACY PrvOnSucceeded '' privacy_mode_impl_linux
+[1797524492.03] PRIVACY reply in 0.10s
+[1797524492.03] DONE 3 on
+[1797524495.69] PRIVACY PrvOffSucceeded '' privacy_mode_impl_linux
+[1797524495.69] PRIVACY reply in 0.06s
+[1797524495.69] DONE 4 off
+[1797524498.52] DONE 5 close
