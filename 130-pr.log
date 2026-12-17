@@ -1,0 +1,28 @@
+Running as unit: rdrebuild.service; invocation ID: 4e3427a9d9ba4676b2c6af977ead2605
+Thu Dec 17 03:46:51 PM UTC 2026
+    Finished `release` profile [optimized] target(s) in 1m 43s
+Thu Dec 17 03:48:35 PM UTC 2026
+91f6d67f3cb4fedebf42378d4402ea9fecc341c588f69b701e07ccbfaa06c14e  /root/lib-pr.so
++ echo BUILD-DONE
+BUILD-DONE
+91f6d67f3cb4fedebf42378d4402ea9fecc341c588f69b701e07ccbfaa06c14e  /usr/share/rustdesk/lib/librustdesk.so
+Done!
+active
+159428 /usr/bin/rustdesk --service
+159476 sudo -E XDG_RUNTIME_DIR=/run/user/1000 -u alice /usr/share/rustdesk/rustdesk --server
+159478 /usr/share/rustdesk/rustdesk --server
+159485 /usr/share/rustdesk/rustdesk --tray
+1
+ipc_drm
+ipc_service
+ipc_service.pid
+ipc_uinput_control
+ipc_uinput_control.pid
+ipc_uinput_keyboard
+ipc_uinput_keyboard.pid
+ipc_uinput_mouse
+ipc_uinput_mouse.pid
+DISPLAY=:0
+WAYLAND_DISPLAY=wayland-0
+XAUTHORITY=/run/user/1000/.mutter-Xwaylandauth.LBME03
+exit=0 15:49:05
