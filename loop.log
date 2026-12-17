@@ -8,3 +8,5 @@
 == 040-basic end 15:23:35
 == 050-killed start 15:23:37
 == 050-killed end 15:24:02
+== 060-lock start 15:24:04
+== 060-lock end 15:24:32
